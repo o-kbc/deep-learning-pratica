@@ -1,6 +1,6 @@
 # Referências
 
-Artigos e materiais citados nos notebooks das aulas 04 e 06, organizados pelo notebook em que aparecem. Quando um trabalho aparece em mais de um notebook, ele é listado só na primeira vez.
+Artigos e materiais citados nos notebooks das aulas 04, 06 e 09, organizados pelo notebook em que aparecem. Quando um trabalho aparece em mais de um notebook, ele é listado só na primeira vez.
 
 ## Aula 04: Segmentação (`segmentacao.ipynb`)
 
@@ -71,6 +71,16 @@ Artigos e materiais citados nos notebooks das aulas 04 e 06, organizados pelo no
 - Ramachandran, P., Zoph, B. e Le, Q. V. *Searching for Activation Functions* (swish). arXiv, 2017.
 - Simonyan, K. e Zisserman, A. *Very Deep Convolutional Networks for Large-Scale Image Recognition* (VGG). ICLR, 2015.
 - Selvaraju, R. R. et al. *Grad-CAM: Visual Explanations from Deep Networks via Gradient-Based Localization*. ICCV, 2017.
+
+## Aula 09: Aceleração em hardware (`aceleracao.ipynb`)
+
+- Micikevicius, P. et al. *Mixed Precision Training*. ICLR, 2018.
+- Jouppi, N. P. et al. *In-Datacenter Performance Analysis of a Tensor Processing Unit*. ISCA, 2017.
+
+## Aula 09: Portabilidade mobile (`portabilidade.ipynb`)
+
+- Bai, J., Lu, F., Zhang, K. et al. *ONNX: Open Neural Network Exchange*. GitHub, 2019.
+- Jacob, B. et al. *Quantization and Training of Neural Networks for Efficient Integer-Arithmetic-Only Inference*. CVPR, 2018.
 
 ## Aplicações: classificação de lesões de pele
 
